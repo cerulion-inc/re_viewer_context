@@ -44,6 +44,10 @@ testing = []
 name = "re_viewer_context"
 path = "src/lib.rs"
 
+[[test]]
+name = "blueprint_disk_persistence"
+path = "tests/blueprint_disk_persistence.rs"
+
 [dependencies.ahash]
 version = "0.8.12"
 

@@ -263,7 +263,9 @@ impl StoreHub {
         (setup_welcome_screen_blueprint)(welcome_screen_blueprint);
 
         Self {
-            persistence,
+            // CERULION FORK (CER-2270): drop the disk loader/saver/deleter when the embedder
+            // turned blueprint disk persistence off.
+            persistence: crate::blueprint_disk_persistence::gate(persistence),
 
             default_blueprint_by_app_id,
             active_blueprint_by_app_id: Default::default(),

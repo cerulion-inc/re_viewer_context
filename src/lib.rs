@@ -41,6 +41,12 @@ mod route;
 mod selection_state;
 mod storage_context;
 pub mod store_hub;
+
+// CERULION FORK (CER-2270): the blueprint disk-persistence switch.
+mod blueprint_disk_persistence;
+pub use self::blueprint_disk_persistence::{
+    blueprint_disk_persistence, set_blueprint_disk_persistence,
+};
 mod store_view_context;
 mod tables;
 mod tensor;
